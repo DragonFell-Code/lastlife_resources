@@ -1,0 +1,9 @@
+{
+	"music.test": {
+		"replace": false,
+		"subtitle": "lastlife.music.test.subtitle",
+		"sounds": [
+		"lastlife:test_song"
+		]
+	}
+}
