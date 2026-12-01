@@ -1,11 +1,11 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "minecraft:block/acacia_leaves",
+    "model": "lastlife:block/mailbox",
     "tints": [
       {
         "type": "minecraft:constant",
-        "value": 16711803
+        "value": 327424
       }
     ]
   }
