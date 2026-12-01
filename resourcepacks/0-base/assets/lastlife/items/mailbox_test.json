@@ -1,12 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "lastlife:block/mailbox",
-    "tints": [
-      {
-        "type": "minecraft:constant",
-        "value": 327424
-      }
-    ]
+    "model": "lastlife:block/mailbox"
   }
 }
