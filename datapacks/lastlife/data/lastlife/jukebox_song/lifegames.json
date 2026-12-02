@@ -1,0 +1,11 @@
+{
+  "sound_event": {
+    "sound_id": "lastlife:music_disc.life_games",
+    "range": 64
+  },
+  "description": {
+    "text": "AI Generated - Life Games"
+  },
+  "length_in_seconds": 149,
+  "comparator_output": 1
+}
