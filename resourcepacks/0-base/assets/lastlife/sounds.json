@@ -1,9 +1,10 @@
 {
-	"music.life_games": {
-		"replace": false,
-		"subtitle": "lastlife.music.life_games.subtitle",
-		"sounds": [
-		"lastlife:life_games"
-		]
-	}
+  "music_disc.life_games": {
+    "sounds": [
+      {
+        "name": "lastlife:music_disc/life_games",
+        "stream": true
+      }
+    ]
+  }
 }
