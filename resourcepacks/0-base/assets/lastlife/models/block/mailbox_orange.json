@@ -1,0 +1,6 @@
+{
+  "parent": "lastlife:block/mailbox_base",
+  "textures": {
+    "0": "lastlife:block/mailbox_orange"
+  }
+}
