@@ -1,0 +1,15 @@
+{
+  "name": "lastlife:dungeon/dead_ends",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:dungeon/dead_ends/dead_end_1",
+        "processors": "lastlife:dungeon_chest_loot"
+      }
+    }
+  ]
+}
