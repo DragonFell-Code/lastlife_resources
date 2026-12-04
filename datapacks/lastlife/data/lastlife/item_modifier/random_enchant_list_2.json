@@ -30,87 +30,87 @@
     {
       "type": "filtered",
       "item_filter": { "predicates": { "minecraft:stored_enchantments": [{"enchantments":  "fire_aspect"}] } },
-      "modifier": { "type": "set_enchantments", "enchantments": { "fire_aspect": 2 } }
+      "on_pass": { "type": "set_enchantments", "enchantments": { "fire_aspect": 2 } }
     },
     {
       "type": "filtered",
       "item_filter": { "predicates": { "minecraft:stored_enchantments": [{"enchantments":  "smite"}] } },
-      "modifier": { "type": "set_enchantments", "enchantments": { "smite": 5 } }
+      "on_pass": { "type": "set_enchantments", "enchantments": { "smite": 5 } }
     },
     {
       "type": "filtered",
       "item_filter": { "predicates": { "minecraft:stored_enchantments": [{"enchantments":  "bane_of_arthropods"}] } },
-      "modifier": { "type": "set_enchantments", "enchantments": { "bane_of_arthropods": 5 } }
+      "on_pass": { "type": "set_enchantments", "enchantments": { "bane_of_arthropods": 5 } }
     },
     {
       "type": "filtered",
       "item_filter": { "predicates": { "minecraft:stored_enchantments": [{"enchantments":  "looting"}] } },
-      "modifier": { "type": "set_enchantments", "enchantments": { "looting": 3 } }
+      "on_pass": { "type": "set_enchantments", "enchantments": { "looting": 3 } }
     },
     {
       "type": "filtered",
       "item_filter": { "predicates": { "minecraft:stored_enchantments": [{"enchantments":  "knockback"}] } },
-      "modifier": { "type": "set_enchantments", "enchantments": { "knockback": 2 } }
+      "on_pass": { "type": "set_enchantments", "enchantments": { "knockback": 2 } }
     },
     {
       "type": "filtered",
       "item_filter": { "predicates": { "minecraft:stored_enchantments": [{"enchantments":  "sweeping_edge"}] } },
-      "modifier": { "type": "set_enchantments", "enchantments": { "sweeping_edge": 3 } }
+      "on_pass": { "type": "set_enchantments", "enchantments": { "sweeping_edge": 3 } }
     },
     {
       "type": "filtered",
       "item_filter": { "predicates": { "minecraft:stored_enchantments": [{"enchantments":  "punch"}] } },
-      "modifier": { "type": "set_enchantments", "enchantments": { "punch": 2 } }
+      "on_pass": { "type": "set_enchantments", "enchantments": { "punch": 2 } }
     },
     {
       "type": "filtered",
       "item_filter": { "predicates": { "minecraft:stored_enchantments": [{"enchantments":  "power"}] } },
-      "modifier": { "type": "set_enchantments", "enchantments": { "power": 5 } }
+      "on_pass": { "type": "set_enchantments", "enchantments": { "power": 5 } }
     },
     {
       "type": "filtered",
       "item_filter": { "predicates": { "minecraft:stored_enchantments": [{"enchantments":  "piercing"}] } },
-      "modifier": { "type": "set_enchantments", "enchantments": { "piercing": 4 } }
+      "on_pass": { "type": "set_enchantments", "enchantments": { "piercing": 4 } }
     },
     {
       "type": "filtered",
       "item_filter": { "predicates": { "minecraft:stored_enchantments": [{"enchantments":  "quick_charge"}] } },
-      "modifier": { "type": "set_enchantments", "enchantments": { "quick_charge": 3 } }
+      "on_pass": { "type": "set_enchantments", "enchantments": { "quick_charge": 3 } }
     },
     {
       "type": "filtered",
       "item_filter": { "predicates": { "minecraft:stored_enchantments": [{"enchantments":  "wind_burst"}] } },
-      "modifier": { "type": "set_enchantments", "enchantments": { "wind_burst": 3 } }
+      "on_pass": { "type": "set_enchantments", "enchantments": { "wind_burst": 3 } }
     },
     {
       "type": "filtered",
       "item_filter": { "predicates": { "minecraft:stored_enchantments": [{"enchantments":  "impaling"}] } },
-      "modifier": { "type": "set_enchantments", "enchantments": { "impaling": 5 } }
+      "on_pass": { "type": "set_enchantments", "enchantments": { "impaling": 5 } }
     },
     {
       "type": "filtered",
       "item_filter": { "predicates": { "minecraft:stored_enchantments": [{"enchantments":  "loyalty"}] } },
-      "modifier": { "type": "set_enchantments", "enchantments": { "loyalty": 3 } }
+      "on_pass": { "type": "set_enchantments", "enchantments": { "loyalty": 3 } }
     },
     {
       "type": "filtered",
       "item_filter": { "predicates": { "minecraft:stored_enchantments": [{"enchantments":  "riptide"}] } },
-      "modifier": { "type": "set_enchantments", "enchantments": { "riptide": 3 } }
+      "on_pass": { "type": "set_enchantments", "enchantments": { "riptide": 3 } }
     },
     {
       "type": "filtered",
       "item_filter": { "predicates": { "minecraft:stored_enchantments": [{"enchantments":  "thorns"}] } },
-      "modifier": { "type": "set_enchantments", "enchantments": { "thorns": 3 } }
+      "on_pass": { "type": "set_enchantments", "enchantments": { "thorns": 3 } }
     },
     {
       "type": "filtered",
       "item_filter": { "predicates": { "minecraft:stored_enchantments": [{"enchantments":  "density"}] } },
-      "modifier": { "type": "set_enchantments", "enchantments": { "density": 5 } }
+      "on_pass": { "type": "set_enchantments", "enchantments": { "density": 5 } }
     },
     {
       "type": "filtered",
       "item_filter": { "predicates": { "minecraft:stored_enchantments": [{"enchantments":  "breach"}] } },
-      "modifier": { "type": "set_enchantments", "enchantments": { "breach": 4 } }
+      "on_pass": { "type": "set_enchantments", "enchantments": { "breach": 4 } }
     }
   ]
 }

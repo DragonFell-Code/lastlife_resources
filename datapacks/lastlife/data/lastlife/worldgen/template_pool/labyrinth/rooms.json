@@ -1,0 +1,222 @@
+{
+  "name": "lastlife:labyrinth/rooms",
+  "fallback": "lastlife:labyrinth/exits",
+  "elements": [
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/rooms/parkour_room",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/rooms/parkour_lava",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/rooms/parkour_stairs",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/rooms/parkour_planks",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/rooms/copper_golem_factory",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/rooms/copper_golem_bridge",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/rooms/copper_golem_bridge_ruins",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/rooms/great_hall",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/rooms/amethyst_mine",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/rooms/corridor",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/rooms/corridor_stairs",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 15,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/rooms/3_way",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/rooms/4_way",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/rooms/curved_stairs_1",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/rooms/curved_stairs_2",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 8,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/rooms/tall_stairs_1",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/rooms/tall_stairs_2",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/rooms/library_1",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/rooms/library_2",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 7,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/rooms/warp_room",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 5,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/rooms/forest_room_1",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 5,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/rooms/forest_room_2",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/rooms/big_library",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/exits/portal",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    }
+  ]
+}

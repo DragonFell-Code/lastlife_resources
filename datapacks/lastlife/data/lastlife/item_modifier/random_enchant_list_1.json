@@ -1,5 +1,5 @@
 {
-  "type": "sequence",
+  "type": "minecraft:sequence",
   "functions": [
     {
       "type": "enchant_randomly",
@@ -27,67 +27,67 @@
     {
       "type": "filtered",
       "item_filter": { "predicates": { "minecraft:stored_enchantments": [{"enchantments":  "unbreaking"}] } },
-      "modifier": { "type": "set_enchantments", "enchantments": { "unbreaking": 3 } }
+      "on_pass": { "type": "set_enchantments", "enchantments": { "unbreaking": 3 } }
     },
     {
       "type": "filtered",
       "item_filter": { "predicates": { "minecraft:stored_enchantments": [{"enchantments":  "protection"}] } },
-      "modifier": { "type": "set_enchantments", "enchantments": { "protection": 4 } }
+      "on_pass": { "type": "set_enchantments", "enchantments": { "protection": 4 } }
     },
     {
       "type": "filtered",
       "item_filter": { "predicates": { "minecraft:stored_enchantments": [{"enchantments":  "blast_protection"}] } },
-      "modifier": { "type": "set_enchantments", "enchantments": { "blast_protection": 4 } }
+      "on_pass": { "type": "set_enchantments", "enchantments": { "blast_protection": 4 } }
     },
     {
       "type": "filtered",
       "item_filter": { "predicates": { "minecraft:stored_enchantments": [{"enchantments": ["fire_protection"]}] } },
-      "modifier": { "type": "set_enchantments", "enchantments": { "fire_protection": 4 } }
+      "on_pass": { "type": "set_enchantments", "enchantments": { "fire_protection": 4 } }
     },
     {
       "type": "filtered",
       "item_filter": { "predicates": { "minecraft:stored_enchantments": [{"enchantments":  "projectile_protection"}] } },
-      "modifier": { "type": "set_enchantments", "enchantments": { "projectile_protection": 4 } }
+      "on_pass": { "type": "set_enchantments", "enchantments": { "projectile_protection": 4 } }
     },
     {
       "type": "filtered",
       "item_filter": { "predicates": { "minecraft:stored_enchantments": [{"enchantments":  "feather_falling"}] } },
-      "modifier": { "type": "set_enchantments", "enchantments": { "feather_falling": 4 } }
+      "on_pass": { "type": "set_enchantments", "enchantments": { "feather_falling": 4 } }
     },
     {
       "type": "filtered",
       "item_filter": { "predicates": { "minecraft:stored_enchantments": [{"enchantments":  "respiration"}] } },
-      "modifier": { "type": "set_enchantments", "enchantments": { "respiration": 3 } }
+      "on_pass": { "type": "set_enchantments", "enchantments": { "respiration": 3 } }
     },
     {
       "type": "filtered",
       "item_filter": { "predicates": { "minecraft:stored_enchantments": [{"enchantments":  "depth_strider"}] } },
-      "modifier": { "type": "set_enchantments", "enchantments": { "depth_strider": 1 } }
+      "on_pass": { "type": "set_enchantments", "enchantments": { "depth_strider": 1 } }
     },
     {
       "type": "filtered",
       "item_filter": { "predicates": { "minecraft:stored_enchantments": [{"enchantments":  "frost_walker"}] } },
-      "modifier": { "type": "set_enchantments", "enchantments": { "frost_walker": 1 } }
+      "on_pass": { "type": "set_enchantments", "enchantments": { "frost_walker": 1 } }
     },
     {
       "type": "filtered",
       "item_filter": { "predicates": { "minecraft:stored_enchantments": [{"enchantments":  "soul_speed"}] } },
-      "modifier": { "type": "set_enchantments", "enchantments": { "soul_speed": 3 } }
+      "on_pass": { "type": "set_enchantments", "enchantments": { "soul_speed": 3 } }
     },
     {
       "type": "filtered",
       "item_filter": { "predicates": { "minecraft:stored_enchantments": [{"enchantments":  "efficiency"}] } },
-      "modifier": { "type": "set_enchantments", "enchantments": { "efficiency": 5 } }
+      "on_pass": { "type": "set_enchantments", "enchantments": { "efficiency": 5 } }
     },
     {
       "type": "filtered",
       "item_filter": { "predicates": { "minecraft:stored_enchantments": [{"enchantments":  "fortune"}] } },
-      "modifier": { "type": "set_enchantments", "enchantments": { "fortune": 3 } }
+      "on_pass": { "type": "set_enchantments", "enchantments": { "fortune": 3 } }
     },
     {
       "type": "filtered",
       "item_filter": { "predicates": { "minecraft:stored_enchantments": [{"enchantments":  "sharpness"}] } },
-      "modifier": { "type": "set_enchantments", "enchantments": { "sharpness": 5 } }
+      "on_pass": { "type": "set_enchantments", "enchantments": { "sharpness": 5 } }
     }
   ]
 }

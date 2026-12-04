@@ -1,0 +1,222 @@
+{
+  "name": "lastlife:labyrinth/extras",
+  "fallback": "lastlife:labyrinth/extras",
+  "elements": [
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/extras/pot_1",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/extras/pot_2",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/extras/pot_3",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/extras/pot_4",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 5,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/extras/pot_5",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 6,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/extras/pot_6",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 16,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/extras/pot_7",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 12,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/extras/pot_8",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/extras/pot_9",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/extras/pot_10",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 8,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/extras/pot_11",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/extras/pot_12",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/extras/pot_13",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/extras/pot_14",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/extras/pot_15",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/extras/pot_16",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 5,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/extras/pot_17",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/extras/pot_18",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/extras/pot_19",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/extras/pot_20",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/extras/pot_21",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/extras/pot_22",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 5,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/extras/wisp_1",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/extras/wisp_2",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    }
+  ]
+}

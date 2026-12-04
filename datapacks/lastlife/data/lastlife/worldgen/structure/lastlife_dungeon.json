@@ -5,8 +5,7 @@
   "step": "surface_structures",
   "terrain_adaptation": "none",
   "liquid_settings": "ignore_waterlogging",
-  "start_pool": "lastlife:dungeon/start",
-  "start_jigsaw_name": "lastlife:center",
+  "start_pool": "lastlife:labyrinth/start",
   "size": 10,
   "start_height": {
     "absolute": 256
