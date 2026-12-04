@@ -1,5 +1,5 @@
 {
-  "type": "lastlife:dungeon_dim_type",
+  "type": "lastlife:labyrinth_dim_type",
   "generator": {
     "type": "minecraft:flat",
     "settings": {
