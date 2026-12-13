@@ -70,7 +70,7 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",
-        "location": "lastlife:labyrinth/grid/syd_amethystclusters_v1",
+        "location": "lastlife:labyrinth/grid/syd_amethystclusters_v2",
         "processors": "lastlife:labyrinth_chest_loot"
       }
     },
@@ -79,7 +79,7 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",
-        "location": "lastlife:labyrinth/grid/syd_basaltdelta1_v1",
+        "location": "lastlife:labyrinth/grid/syd_basaltdelta1_v2",
         "processors": "lastlife:labyrinth_chest_loot"
       }
     },
@@ -88,7 +88,7 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",
-        "location": "lastlife:labyrinth/grid/syd_deadcoralreef_v3",
+        "location": "lastlife:labyrinth/grid/syd_deadcoralreef_v4",
         "processors": "lastlife:labyrinth_chest_loot"
       }
     },
@@ -97,7 +97,7 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",
-        "location": "lastlife:labyrinth/grid/syd_sulfursurprise_v1",
+        "location": "lastlife:labyrinth/grid/syd_sulfursurprise_v2",
         "processors": "lastlife:labyrinth_chest_loot"
       }
     },
