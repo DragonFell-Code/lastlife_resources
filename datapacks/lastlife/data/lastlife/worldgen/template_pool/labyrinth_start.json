@@ -5,7 +5,7 @@
       "weight": 1,
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "lastlife:labyrinth/grid/melly_dragonroom_noloot_v2",
+        "location": "lastlife:labyrinth/grid/melly_dragonroom_noloot_v3",
         "projection": "rigid",
         "processors": "minecraft:empty"
       }

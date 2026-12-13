@@ -16,7 +16,7 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",
-        "location": "lastlife:labyrinth/grid/melly_dappledforestcabin_v1",
+        "location": "lastlife:labyrinth/grid/melly_dappledforestcabin_v2",
         "processors": "lastlife:labyrinth_chest_loot"
       }
     },
@@ -34,7 +34,7 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",
-        "location": "lastlife:labyrinth/grid/melly_library_v1",
+        "location": "lastlife:labyrinth/grid/melly_library_v2",
         "processors": "lastlife:labyrinth_chest_loot"
       }
     },
@@ -43,7 +43,7 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",
-        "location": "lastlife:labyrinth/grid/melly_soupcanneighborhood_v1",
+        "location": "lastlife:labyrinth/grid/melly_soupcanneighborhood_v2",
         "processors": "lastlife:labyrinth_chest_loot"
       }
     },
@@ -52,7 +52,7 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",
-        "location": "lastlife:labyrinth/grid/melly_warpedportalroom_v1",
+        "location": "lastlife:labyrinth/grid/melly_warpedportalroom_v2",
         "processors": "lastlife:labyrinth_chest_loot"
       }
     },
@@ -61,7 +61,7 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",
-        "location": "lastlife:labyrinth/grid/melly_winecellar_v1",
+        "location": "lastlife:labyrinth/grid/melly_winecellar_v2",
         "processors": "lastlife:labyrinth_chest_loot"
       }
     },
@@ -98,6 +98,15 @@
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",
         "location": "lastlife:labyrinth/grid/syd_sulfursurprise_v1",
+        "processors": "lastlife:labyrinth_chest_loot"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "lastlife:labyrinth/grid/melly_warpedhub_v1",
         "processors": "lastlife:labyrinth_chest_loot"
       }
     }
