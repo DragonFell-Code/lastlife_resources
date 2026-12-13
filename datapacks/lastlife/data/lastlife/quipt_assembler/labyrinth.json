@@ -1,0 +1,19 @@
+{
+  "template_pool": "lastlife:labyrinth_start",
+  "start_piece": "lastlife:labyrinth/entrance",
+  "rooms": {
+    "lastlife:labyrinth/grid/melly_christmasvillage_v2": 1,
+    "lastlife:labyrinth/grid/melly_dappledforestcabin_v2": 1,
+    "lastlife:labyrinth/grid/melly_dragonroom_noloot_v3": 1,
+    "lastlife:labyrinth/grid/melly_gardenpicnic_v2": 1,
+    "lastlife:labyrinth/grid/melly_library_v2": 1,
+    "lastlife:labyrinth/grid/melly_soupcanneighborhood_v2": 1,
+    "lastlife:labyrinth/grid/melly_warpedhub_v1": 1,
+    "lastlife:labyrinth/grid/melly_warpedportalroom_v2": 1,
+    "lastlife:labyrinth/grid/melly_winecellar_v2": 1,
+    "lastlife:labyrinth/grid/syd_amethystclusters_v2": 1,
+    "lastlife:labyrinth/grid/syd_basaltdelta1_v2": 1,
+    "lastlife:labyrinth/grid/syd_deadcoralreef_v4": 1,
+    "lastlife:labyrinth/grid/syd_sulfursurprise_v2": 1
+  }
+}
