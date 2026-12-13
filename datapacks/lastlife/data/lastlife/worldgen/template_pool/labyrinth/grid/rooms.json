@@ -7,7 +7,7 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",
-        "location": "lastlife:labyrinth/grid/melly_christmasvillage_v1",
+        "location": "lastlife:labyrinth/grid/melly_christmasvillage_v2",
         "processors": "lastlife:labyrinth_chest_loot"
       }
     },
@@ -25,7 +25,7 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",
-        "location": "lastlife:labyrinth/grid/melly_gardenpicnic_v1",
+        "location": "lastlife:labyrinth/grid/melly_gardenpicnic_v2",
         "processors": "lastlife:labyrinth_chest_loot"
       }
     },
