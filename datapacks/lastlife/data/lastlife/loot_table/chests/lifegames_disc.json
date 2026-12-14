@@ -12,7 +12,7 @@
               "type": "minecraft:set_components",
               "components": {
                 "minecraft:item_model": "lastlife:lifegames_disc",
-                "minecraft:jukebox_playable": "minecraft:13"
+                "minecraft:jukebox_playable": "lastlife:lifegames"
               }
             }
           ]
