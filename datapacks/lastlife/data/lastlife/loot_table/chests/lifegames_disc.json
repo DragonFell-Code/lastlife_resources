@@ -12,7 +12,7 @@
               "type": "minecraft:set_components",
               "components": {
                 "minecraft:item_model": "lastlife:lifegames_disc",
-                "minecraft:jukebox_playable": "lastlife:lifegames"
+                "minecraft:jukebox_playable": "minecraft:music_disc_13"
               }
             }
           ]
